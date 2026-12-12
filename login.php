@@ -1,0 +1,1 @@
+<section class="auth card"><h1>تسجيل الدخول</h1><form method="post"><input type="hidden" name="csrf" value="<?=e(csrf_token())?>"><label>البريد الإلكتروني</label><input name="email" type="email" required><label>كلمة المرور</label><input name="password" type="password" required><button class="btn">دخول</button></form></section>

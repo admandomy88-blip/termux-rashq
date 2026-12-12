@@ -1,0 +1,9 @@
+{
+  "name": "termux-rashq-ultra-netlify",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "netlify dev", "build": "echo Static Netlify build ready"},
+  "dependencies": {"@supabase/supabase-js": "^2.57.0"},
+  "devDependencies": {"netlify-cli": "^23.5.0"}
+}
